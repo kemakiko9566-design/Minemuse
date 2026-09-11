@@ -1,0 +1,77 @@
+// MineMuse v2 简化翻译
+// 仅保留 dna 页面 + 通用 key 需要的字段
+
+export const en = {
+  common: {
+    appName: 'MineMuse',
+    save: 'Save',
+    cancel: 'Cancel',
+    delete: 'Delete',
+    confirm: 'Confirm',
+    close: 'Close',
+    loading: 'Loading...',
+    error: 'Error',
+    success: 'Success',
+    noData: 'No data yet.',
+    search: 'Search',
+    filter: 'Filter',
+    all: 'All',
+    theme: 'Theme',
+  },
+
+  dna: {
+    title: 'Aesthetic DNA',
+    subtitle: 'Train your personal taste, track your evolution',
+    radarTitle: 'Style DNA Radar',
+    distributionTitle: 'Style Distribution',
+    tagsTitle: 'Top Tags',
+    colorsTitle: 'Color Palette',
+    evolutionTitle: 'Evolution (last {days} days)',
+    snapshot: 'Snapshot',
+    snapshotNow: 'Take Snapshot',
+    snapshotDesc: 'Record current DNA state for evolution tracking',
+    noData: 'No analysis data yet. Start analyzing images to build your DNA.',
+    noSnapshot: 'No snapshots yet. Take your first snapshot to track evolution.',
+    noEvolution: 'Not enough data to show evolution. Take more snapshots over time.',
+    totalAnalyses: 'Total Analyses',
+    topBrand: 'Top Brand',
+    keyMoments: 'Key Moments',
+    exportPack: 'Export Style Pack',
+    packName: 'Style Pack Name',
+    author: 'Author',
+    export: 'Export',
+    cancel: 'Cancel',
+    exported: 'Style Pack exported',
+  },
+
+  analyze: {
+    title: 'Analyze Image',
+    dropHere: 'Drop image here',
+    orClick: 'or click to upload',
+    pasteSupport: 'Paste from clipboard also supported',
+    start: 'Analyze',
+    analyzing: 'Analyzing...',
+    localMode: 'Local (Ollama)',
+    cloudMode: 'Cloud API',
+    apiKeyPlaceholder: 'Enter your API key',
+    apiKeyRequired: 'API key required for cloud mode',
+    noFile: 'Please select an image file',
+    result: 'Result',
+    costLabel: 'Cost',
+  },
+
+  settings: {
+    title: 'Settings',
+    language: 'Language',
+    languageDesc: 'Choose your application language',
+    chinese: '中文',
+    english: 'English',
+    data: 'Data',
+    export: 'Export All',
+    clear: 'Clear All',
+    apiKey: 'Vision API Key',
+    apiKeyDesc: 'Used for cloud vision analysis. Stored locally (W2 will encrypt).',
+  },
+}
+
+export type TranslationKeys = typeof en
